@@ -1,0 +1,8 @@
+body { font-family: sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; padding-top: 50px; }
+.painel-voo { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 300px; text-align: center; }
+.aviao { font-size: 50px; margin: 20px 0; transition: transform 2s; } /* O transition cria a animação */
+.controles button { margin: 5px; padding: 10px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 5px; }
+.controles button:hover { background: #0056b3; }
+
+/* Classe que será adicionada via JS para animar o avião */
+.voando { transform: translateX(+1000px) rotate(-10000deg); }
